@@ -1,4 +1,4 @@
-# MAME
+# MAME Setup
 
 [MAME](http://www.mamedev.org) is an amazing program that emulates pretty much every arcade system that existed. The only issue is that it can be a bit complicated to setup and a lot of the helpers softwares gravitating around it are imperfect or incomplete. Friends always ask me to set it up for them and I got tired to maintain these installations. Git seemed a good way for me to distribute the setup and them update easily.
 
